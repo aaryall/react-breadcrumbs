@@ -1,0 +1,40 @@
+.app{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.home{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+ 
+}
+.trending{
+   margin-bottom: 90px;
+}
+.home-container{
+  display: flex;
+  flex-direction: column;
+}
+.home-page-product{
+  display: grid;
+  grid-template-columns: auto auto auto;
+  gap: 20px;
+
+}
+
+.product{
+  border: 1px solid black;
+  width: 310px;
+  height: 380px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* .title{
+  text-align: center;
+  margin: 0;
+  padding-left: 30px;
+} */
